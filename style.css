@@ -1,0 +1,50 @@
+:root {
+    --cor-fundo: #EBECEE;
+    --cor-principal: #002F52;
+    --cor-destaque: #EB9B00;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-principal);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+header {
+    background-color: white;
+    padding: 20px;
+    border-bottom: 2px solid var(--cor-destaque);
+}
+
+.chamada {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.categoria {
+    padding: 20px;
+}
+
+.categoria-livros {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+}
+
+.capa-livro {
+    background-color: var(--cor-principal);
+    color: white;
+    width: 140px;
+    height: 200px;
+    border-radius: 8px;
+    border-left: 6px solid var(--cor-destaque);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
